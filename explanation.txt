@@ -1,0 +1,42 @@
+DS BOOK
+Forward indexing-one topic we are searching 2 times .main topic-->sub topic
+->Intorduction to DS   2
+->makefile             4
+->TC                   7
+->linked list          10
+...
+
+Glossary
+->they mention every topic so one time we are searching
+ex:
+file1.txt file2.txt
+file1.txt->hii hello how are you
+file2.txt->hii had breakfast
+search hii
+
+this is also forward indexing ->O(n^2)
+
+inverted indexing
+->create database
+->store the contents of file1,file2
+->map the file names
+
+5 operations
+1.create a database
+2.display database
+3.search database
+4.update database
+5.save database
+
+1.input-n number of files and it should be .txt --pass int command li2ne
+    ./a.out file1.txt file2.txt
+2.file validation-cmd line validation
+  step1:check .txt file or not
+  step2:if .txt go to step3 
+  step3:check whether the file is present in our directory or not
+  step4:if the file is present go to stpe5
+  step5:if the file is having contents
+  step6:store the valid file names-store in SLL
+  
+
+
